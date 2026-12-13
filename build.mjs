@@ -44,7 +44,7 @@ function document(page, body, active) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHtml(page.title)}</title>
   <meta name="description" content="${escapeHtml(page.description)}">
-  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" href="/favicon.ico?v=2">
   <link rel="stylesheet" href="/assets/reference.css">
   <link rel="stylesheet" href="/assets/storefront.css">
   <script type="module" src="/assets/storefront.js"></script>
