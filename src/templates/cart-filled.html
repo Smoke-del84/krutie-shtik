@@ -1,0 +1,17 @@
+<div class="relative z-50 shadow-lg transition ease-in-out     inset-y-0 right-0 h-full border-l   flex w-full flex-col gap-0 bg-background p-0 sm:max-w-md">
+<button type="button" class="absolute right-4 top-4 rounded-sm opacity-70 ring-offset-background cursor-pointer transition-opacity hover:opacity-100 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none data-[state=open]:bg-secondary" data-close-cart=""><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x h-4 w-4" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span class="sr-only">Закрыть</span></button><div class="flex flex-col space-y-2 sm:text-left border-b border-border px-6 py-5 text-left">
+<h2 id="cart-title" class="flex items-center gap-2 font-display text-3xl font-semibold text-primary-deep">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-6 text-primary" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> Корзина</h2>
+<p id="cart-description" class="text-sm text-muted-foreground" data-cart-count="">Товаров в корзине: 1</p>
+</div>
+<ul class="flex-1 space-y-4 overflow-y-auto px-6 py-5" data-cart-items=""></ul>
+<div class="space-y-4 border-t border-border bg-card px-6 py-5">
+<div class="flex items-center justify-between text-sm text-muted-foreground">
+<span>Доставка</span><span data-cart-delivery="">Рассчитаем при оформлении</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="font-semibold">Итого</span><span class="font-display text-3xl font-bold text-primary-deep" data-cart-total="">2 490 ₽</span>
+</div>
+<button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 rounded-full bg-primary text-primary-foreground shadow-soft font-semibold transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary-deep hover:shadow-float h-12 px-8 text-base w-full" data-checkout="">Оформить заказ</button><button type="button" class="w-full text-center text-xs text-muted-foreground underline-offset-4 hover:text-primary-deep hover:underline" data-clear-cart="">Очистить корзину</button>
+</div>
+</div>

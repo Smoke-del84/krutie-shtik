@@ -1,0 +1,237 @@
+{
+  "pages": {
+    "home": {
+      "title": "Krutie Shtuki — цветы и подарки ручной работы",
+      "description": "Букеты из синели, тканевые аксессуары, декор и подарочные наборы ручной работы от мастерской Krutie Shtuki."
+    },
+    "about": {
+      "title": "О нас — мастерская Krutie Shtuki",
+      "description": "История мастерской Krutie Shtuki: как мы создаём цветы из синели и подарки ручной работы."
+    },
+    "contacts": {
+      "title": "Контакты и доставка — Krutie Shtuki",
+      "description": "Как связаться с мастерской Krutie Shtuki, условия доставки и ответы на вопросы."
+    },
+    "catalog": {
+      "title": "Каталог — Krutie Shtuki",
+      "description": "Каталог изделий ручной работы: букеты из синели, аксессуары, декор и подарочные наборы."
+    },
+    "favorites": {
+      "title": "Избранное — Krutie Shtuki",
+      "description": "Ваши избранные изделия ручной работы из мастерской Krutie Shtuki."
+    },
+    "missing": {
+      "title": "Krutie Shtuki — магазин вещей ручной работы",
+      "description": "Цветы из синели, аксессуары, декор и подарочные наборы ручной работы."
+    }
+  },
+  "products": {
+    "rozovyj-rassvet": {
+      "name": "Букет «Розовый рассвет»",
+      "category": "bouquets",
+      "status": "В наличии",
+      "price": 2490,
+      "description": "Девять нежных роз из пушистой синели в крафтовой упаковке.",
+      "image": "/assets/bouquet-roses-Cu5a4YXM.jpg",
+      "available": true,
+      "stockClasses": "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-semibold bg-success-soft text-success self-start",
+      "related": [
+        "lavandovoe-pole",
+        "pionovaya-nezhnost"
+      ]
+    },
+    "pionovaya-nezhnost": {
+      "name": "Букет «Пионовая нежность»",
+      "category": "bouquets",
+      "status": "Под заказ · 3–5 дней",
+      "price": 3290,
+      "description": "Пышные пионы из фетра и шёлка в керамической вазе.",
+      "image": "/assets/bouquet-peonies-z9Y9FEqd.jpg",
+      "available": true,
+      "stockClasses": "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-semibold bg-secondary text-secondary-foreground self-start",
+      "related": [
+        "rozovyj-rassvet",
+        "lavandovoe-pole"
+      ]
+    },
+    "zakolka-sakura": {
+      "name": "Заколка-краб «Сакура»",
+      "category": "accessories",
+      "status": "В наличии",
+      "price": 690,
+      "description": "Цветы сакуры из ткани и жемчужные бусины.",
+      "image": "/assets/clip-sakura-B4HaeI7N.jpg",
+      "available": true,
+      "stockClasses": "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-semibold bg-success-soft text-success self-start",
+      "related": [
+        "skrunchi-oblako",
+        "broshj-romashka"
+      ]
+    },
+    "svecha-cvetushchij-sad": {
+      "name": "Свеча «Цветущий сад»",
+      "category": "decor",
+      "status": "В наличии",
+      "price": 1290,
+      "description": "Соевая свеча с сухоцветами в керамической баночке.",
+      "image": "/assets/candle-garden-Dm38GmT2.jpg",
+      "available": true,
+      "stockClasses": "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-semibold bg-success-soft text-success self-start",
+      "related": [
+        "venok-vesennij",
+        "vaza-tyulpany"
+      ]
+    },
+    "nabor-nezhnyj-podarok": {
+      "name": "Набор «Нежный подарок»",
+      "category": "gifts",
+      "status": "В наличии",
+      "price": 3490,
+      "description": "Мини-букет, скранчи, свеча и открытка в коробке.",
+      "image": "/assets/gift-tender-DD0XtUTk.jpg",
+      "available": true,
+      "stockClasses": "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-semibold bg-success-soft text-success self-start",
+      "related": [
+        "nabor-devichnik",
+        "nabor-cvetochnoe-nastroenie"
+      ]
+    },
+    "nabor-cvetochnoe-nastroenie": {
+      "name": "Набор «Цветочное настроение»",
+      "category": "gifts",
+      "status": "Под заказ · 3–5 дней",
+      "price": 4290,
+      "description": "Букет роз и пионов, свеча и брошь в шляпной коробке.",
+      "image": "/assets/gift-flower-mood-CVEIfD2A.jpg",
+      "available": true,
+      "stockClasses": "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-semibold bg-secondary text-secondary-foreground self-start",
+      "related": [
+        "nabor-nezhnyj-podarok",
+        "nabor-devichnik"
+      ]
+    },
+    "lavandovoe-pole": {
+      "name": "Букет «Лавандовое поле»",
+      "category": "bouquets",
+      "status": "Осталось мало",
+      "price": 1890,
+      "description": "Охапка лаванды из синели с льняной лентой.",
+      "image": "/assets/bouquet-lavender-DzZi-nHS.jpg",
+      "available": true,
+      "stockClasses": "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-semibold bg-warning-soft text-warning self-start",
+      "related": [
+        "rozovyj-rassvet",
+        "pionovaya-nezhnost"
+      ]
+    },
+    "skrunchi-oblako": {
+      "name": "Набор резинок «Облако»",
+      "category": "accessories",
+      "status": "В наличии",
+      "price": 590,
+      "description": "Три атласные резинки-скранчи в пастельных тонах.",
+      "image": "/assets/scrunchies-B7H5n0hh.jpg",
+      "available": true,
+      "stockClasses": "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-semibold bg-success-soft text-success self-start",
+      "related": [
+        "zakolka-sakura",
+        "broshj-romashka"
+      ]
+    },
+    "broshj-romashka": {
+      "name": "Брошь «Ромашка»",
+      "category": "accessories",
+      "status": "Осталось мало",
+      "price": 790,
+      "description": "Валяная брошь-ромашка с солнечной серединкой.",
+      "image": "/assets/brooch-daisy-C818sZE-.jpg",
+      "available": true,
+      "stockClasses": "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-semibold bg-warning-soft text-warning self-start",
+      "related": [
+        "zakolka-sakura",
+        "skrunchi-oblako"
+      ]
+    },
+    "venok-vesennij": {
+      "name": "Венок «Весенний»",
+      "category": "decor",
+      "status": "Нет в наличии",
+      "price": 2790,
+      "description": "Интерьерный венок из тканевых цветов с бантом.",
+      "image": "/assets/wreath-spring-B8lqErz9.jpg",
+      "available": false,
+      "stockClasses": "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-semibold bg-muted text-muted-foreground self-start",
+      "related": [
+        "svecha-cvetushchij-sad",
+        "vaza-tyulpany"
+      ]
+    },
+    "vaza-tyulpany": {
+      "name": "Композиция «Тюльпаны»",
+      "category": "decor",
+      "status": "В наличии",
+      "price": 1590,
+      "description": "Тюльпаны из синели в маленькой молочной вазочке.",
+      "image": "/assets/vase-tulips-CO7jRMsw.jpg",
+      "available": true,
+      "stockClasses": "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-semibold bg-success-soft text-success self-start",
+      "related": [
+        "svecha-cvetushchij-sad",
+        "venok-vesennij"
+      ]
+    },
+    "nabor-devichnik": {
+      "name": "Набор «Для волос»",
+      "category": "gifts",
+      "status": "Осталось мало",
+      "price": 1990,
+      "description": "Цветочные заколки, жемчужные невидимки и бант.",
+      "image": "/assets/gift-hair-C0w8w5eD.jpg",
+      "available": true,
+      "stockClasses": "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-semibold bg-warning-soft text-warning self-start",
+      "related": [
+        "nabor-nezhnyj-podarok",
+        "nabor-cvetochnoe-nastroenie"
+      ]
+    }
+  },
+  "featured": [
+    "rozovyj-rassvet",
+    "pionovaya-nezhnost",
+    "zakolka-sakura",
+    "svecha-cvetushchij-sad",
+    "nabor-nezhnyj-podarok",
+    "nabor-cvetochnoe-nastroenie"
+  ],
+  "categories": {
+    "": {
+      "name": "Все",
+      "description": "Каждая вещь сделана вручную в нашей мастерской.",
+      "heading": "Все изделия"
+    },
+    "bouquets": {
+      "name": "Цветочные букеты",
+      "description": "Букеты из синели и ткани, которые не завянут",
+      "heading": "Цветочные букеты"
+    },
+    "accessories": {
+      "name": "Аксессуары",
+      "description": "Заколки, броши и резинки ручной работы",
+      "heading": "Аксессуары"
+    },
+    "decor": {
+      "name": "Декоративные изделия",
+      "description": "Венки, свечи и уютные мелочи для дома",
+      "heading": "Декоративные изделия"
+    },
+    "gifts": {
+      "name": "Подарочные наборы",
+      "description": "Готовые подарки в красивой упаковке",
+      "heading": "Подарочные наборы"
+    }
+  },
+  "categoryClasses": {
+    "true": "rounded-full px-4 py-2 text-sm font-semibold transition-all duration-300 bg-primary text-primary-foreground shadow-soft",
+    "false": "rounded-full px-4 py-2 text-sm font-semibold transition-all duration-300 bg-secondary text-secondary-foreground hover:-translate-y-0.5 hover:bg-accent"
+  }
+}
